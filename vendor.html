@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Vendor | Kiran Stores</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="checkVendor()">
+
+<header>
+  <h2>Vendor Dashboard / ವ್ಯಾಪಾರಿ</h2>
+  <a href="logout.html">Logout</a>
+</header>
+
+<div class="container">
+
+  <h3>Add Item / ವಸ್ತು ಸೇರಿಸಿ</h3>
+  <input id="item" placeholder="Item name">
+  <input id="price" placeholder="Price">
+  <button onclick="addItem()">Add Item</button>
+
+  <hr>
+
+  <button class="primary" onclick="loadOrders()">
+    View Orders / ಆರ್ಡರ್‌ಗಳು
+  </button>
+
+  <div id="orders"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Consumer | Kiran Stores</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="checkConsumer()">
+
+<header>
+  <h2>Consumer Dashboard / ಗ್ರಾಹಕ</h2>
+  <a href="logout.html">Logout</a>
+</header>
+
+<div class="container">
+
+  <label>Select Store / ಅಂಗಡಿ ಆಯ್ಕೆ:</label>
+  <select id="vendor" onchange="loadItems()">
+    <option value="">-- Select Store --</option>
+    <option>Kiran Store</option>
+    <option>Ramesh Store</option>
+  </select>
+
+  <div id="items" class="grid"></div>
+
+  <h3>Total: ₹<span id="total">0</span></h3>
+
+  <button class="primary" onclick="placeOrder()">
+    Place Order / ಆರ್ಡರ್ ಸಲ್ಲಿಸಿ
+  </button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
